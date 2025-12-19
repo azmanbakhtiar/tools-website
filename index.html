@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Simple Tools</title>
+</head>
+<body>
+
+  <h1>Simple Online Tools</h1>
+  <p>Free unit converters</p>
+
+  <h3>CM to MM Converter</h3>
+  <input type="number" id="cm" placeholder="Enter cm">
+  <button onclick="convert()">Convert</button>
+  <p id="result"></p>
+
+  <script>
+    function convert() {
+      let cm = document.getElementById("cm").value;
+      document.getElementById("result").innerText =
+        cm + " cm = " + (cm * 10) + " mm";
+    }
+  </script>
+
+</body>
+</html>
